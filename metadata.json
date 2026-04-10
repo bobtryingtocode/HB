@@ -1,0 +1,5 @@
+{
+  "name": "HealthBridge",
+  "description": "Accelerate Bridge2AI Stage 2 compliance with templated MuleSoft integrations. Connect your EHR to the NIH Common Fund Data Ecosystem and Bridge2AI portal seamlessly.",
+  "requestFramePermissions": []
+}
